@@ -1,0 +1,17 @@
+@"
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+"@ | Set-Content .gitignore
